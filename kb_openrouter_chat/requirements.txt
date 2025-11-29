@@ -1,0 +1,6 @@
+streamlit
+chromadb==0.3.26
+pypdf
+requests
+python-dotenv
+tqdm

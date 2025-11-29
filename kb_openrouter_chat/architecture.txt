@@ -1,0 +1,7 @@
+Architecture:
+[User - Streamlit Chat UI] -> streamlit_app.py -> agent.py -> (ChromaDB for retrieval) -> OpenRouter (embeddings + chat)
+
+Flow:
+- Upload docs -> saved to ./docs (streamlit)
+- Click 'Ingest' -> ingest.py splits, calls embeddings, stores vectors in ChromaDB
+- Chat UI -> agent.py embeds query, retrieves top-K, sends prompt with context to OpenRouter chat endpoint -> displays answer
